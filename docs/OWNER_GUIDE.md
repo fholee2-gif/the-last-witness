@@ -18,6 +18,8 @@ There are **no bills**: no server, no database, no AI subscription, no paid app 
 
 ## 2. How players find and play it
 
+**Your game address:** https://fholee2-gif.github.io/the-last-witness/
+
 1. You post the game link on Facebook.
 2. A player taps it and the game opens in their browser.
 3. They can keep playing in the browser, or install it:

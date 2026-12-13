@@ -2,6 +2,8 @@
 
 A free, installable, mobile-first interactive crime thriller. One continuous investigation across a season of ~15-minute episodes. No account, no purchases, no server bill.
 
+**Live game:** https://fholee2-gif.github.io/the-last-witness/
+
 - **Episode 1: “Room 214”** is written, implemented and playable from beginning to end.
 - Installable as a Progressive Web App on Android, iPhone, tablets and desktop browsers.
 - Progress and profiles are stored locally on the player's device.

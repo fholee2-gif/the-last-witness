@@ -1,6 +1,6 @@
 # Facebook kit
 
-Everything in this file is ready to copy, paste and post. Replace `[YOUR GAME LINK]` with the address from GitHub Pages (for example `https://yourname.github.io/the-last-witness/`).
+Everything in this file is ready to copy, paste and post. The game link is `https://fholee2-gif.github.io/the-last-witness/`.
 
 ---
 
@@ -31,7 +31,7 @@ Everything in this file is ready to copy, paste and post. Replace `[YOUR GAME LI
 >
 > Investigate, interrogate, decide. Then tell me which decision you regret.
 >
-> Play free: [YOUR GAME LINK]
+> Play free: https://fholee2-gif.github.io/the-last-witness/
 
 ## Episode announcement template
 
@@ -41,13 +41,13 @@ Everything in this file is ready to copy, paste and post. Replace `[YOUR GAME LI
 >
 > The case continues in the same app you already have. Open it and the episode is waiting.
 >
-> Play free: [YOUR GAME LINK]
+> Play free: https://fholee2-gif.github.io/the-last-witness/
 
 ## "Replay" / discussion post
 
 > If you've played Room 214: what did you do with the photograph? Keep it, hand it over, or ask the question?
 >
-> No wrong answers. Only consequences. [YOUR GAME LINK]
+> No wrong answers. Only consequences. https://fholee2-gif.github.io/the-last-witness/
 
 ## Installation post
 
@@ -56,7 +56,7 @@ Everything in this file is ready to copy, paste and post. Replace `[YOUR GAME LI
 > iPhone/Safari – open the link, tap Share, choose "Add to Home Screen".
 > Desktop – open in Chrome or Edge and use the install icon in the address bar.
 >
-> [YOUR GAME LINK]
+> https://fholee2-gif.github.io/the-last-witness/
 
 ---
 
@@ -65,7 +65,7 @@ Everything in this file is ready to copy, paste and post. Replace `[YOUR GAME LI
 Every episode has a deep link:
 
 ```
-[YOUR GAME LINK]#/ep/ep01
+https://fholee2-gif.github.io/the-last-witness/#/ep/ep01
 ```
 
 Opening it takes the player to the episode list with that episode highlighted. Episode 1 needs no previous unlock. Later episodes show as locked until the player finishes the one before.
