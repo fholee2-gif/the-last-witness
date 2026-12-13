@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>The Last Witness · Portrait post</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 1080px; height: 1350px; overflow: hidden; }
+      body {
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        color: #e9e4da;
+        background:
+          radial-gradient(700px 600px at 85% 4%, rgba(122, 147, 173, 0.16), transparent 62%),
+          radial-gradient(760px 620px at 4% 30%, rgba(216, 178, 110, 0.1), transparent 58%),
+          radial-gradient(900px 700px at 50% 118%, rgba(96, 58, 26, 0.3), transparent 62%),
+          linear-gradient(165deg, #0a0f16 0%, #070a0e 55%, #04060a 100%);
+        position: relative;
+      }
+      .rain { position: absolute; inset: 0; opacity: .38; background-image: repeating-linear-gradient(112deg, rgba(255,255,255,.05) 0 1px, transparent 1px 28px); mix-blend-mode: overlay; }
+      .vignette { position: absolute; inset: 0; box-shadow: inset 0 0 260px 80px rgba(0,0,0,.85); }
+      .frame { position: absolute; inset: 32px; border: 1px solid rgba(216,178,110,.26); }
+      .content { position: absolute; inset: 96px 88px 80px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .stamp {
+        border: 1px solid rgba(216,178,110,.45); border-radius: 2px; color: #d8b26e;
+        font-size: 15px; letter-spacing: .32em; padding: 8px 16px 8px 20px; text-transform: uppercase;
+        transform: rotate(-1.2deg); margin-bottom: 44px;
+      }
+      .icon { width: 190px; height: 190px; border-radius: 26px; box-shadow: 0 26px 80px rgba(0,0,0,.62); margin-bottom: 46px; position: relative; }
+      h1 {
+        font-family: Georgia, 'Times New Roman', serif; font-weight: 600;
+        font-size: 112px; line-height: .86; letter-spacing: .01em; color: #f1ece2;
+      }
+      h1 em { display: block; font-style: italic; color: #d8b26e; letter-spacing: .05em; }
+      .tagline { font-family: Georgia, serif; font-style: italic; color: #b9b3a8; font-size: 30px; margin-top: 34px; max-width: 700px; line-height: 1.35; }
+      .rule { width: 80px; height: 1px; background: rgba(216,178,110,.5); margin: 42px 0 30px; }
+      .meta { font-size: 14px; letter-spacing: .36em; color: #8b939b; text-transform: uppercase; }
+      .badges { display: flex; gap: 10px; margin-top: 28px; flex-wrap: wrap; justify-content: center; }
+      .badges span { font-size: 12px; letter-spacing: .16em; color: #cfc9bd; border: 1px solid rgba(216,178,110,.24); border-radius: 999px; padding: 7px 14px; text-transform: uppercase; background: rgba(255,255,255,.02); }
+      .footer { position: absolute; left: 0; right: 0; bottom: 52px; text-align: center; font-size: 12px; letter-spacing: .3em; color: #6f777f; text-transform: uppercase; }
+    </style>
+  </head>
+  <body>
+    <div class="rain"></div>
+    <div class="vignette"></div>
+    <div class="frame"></div>
+    <div class="content">
+      <div class="stamp">Season One · Harbor City</div>
+      <img class="icon" src="../public/icons/icon-512.png" alt="" />
+      <h1>THE LAST<em>WITNESS</em></h1>
+      <p class="tagline">One woman is missing. Everyone tells a different story.</p>
+      <div class="rule"></div>
+      <div class="meta">An interactive crime thriller</div>
+      <div class="badges"><span>Free to play</span><span>No account</span><span>Installs from the browser</span></div>
+    </div>
+    <div class="footer">Investigate · Interrogate · Decide</div>
+  </body>
+</html>

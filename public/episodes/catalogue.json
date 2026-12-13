@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "0.1.0",
+  "publishedAt": "2026-12-13T15:27:03.789Z",
+  "seasonComplete": false,
+  "episodes": [
+    {
+      "id": "ep01",
+      "number": 1,
+      "title": "Room 214",
+      "subtitle": "The Meridian forgets nothing. It just keeps different books.",
+      "synopsis": "A night auditor vanishes from a waterfront hotel. Her sister has a voicemail she cannot bear to hear again, the manager has a ledger he cannot explain, and every answer points toward a room that was paid for in cash.",
+      "estimatedMinutes": 15,
+      "contentVersion": 1,
+      "minAppVersion": "0.1.0",
+      "file": "episodes/ep01.json"
+    }
+  ]
+}

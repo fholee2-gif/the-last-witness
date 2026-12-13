@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>The Last Witness · Facebook cover</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 1200px; height: 630px; overflow: hidden; }
+      body {
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        color: #e9e4da;
+        background:
+          radial-gradient(900px 500px at 82% 8%, rgba(122, 147, 173, 0.18), transparent 60%),
+          radial-gradient(800px 560px at 8% 24%, rgba(216, 178, 110, 0.1), transparent 55%),
+          radial-gradient(700px 500px at 50% 120%, rgba(90, 55, 25, 0.28), transparent 60%),
+          linear-gradient(160deg, #0a0f16 0%, #070a0e 55%, #05070a 100%);
+        position: relative;
+      }
+      .rain {
+        position: absolute; inset: 0; opacity: .4;
+        background-image: repeating-linear-gradient(112deg, rgba(255,255,255,.05) 0 1px, transparent 1px 26px);
+        mix-blend-mode: overlay;
+      }
+      .vignette { position: absolute; inset: 0; box-shadow: inset 0 0 220px 60px rgba(0,0,0,.85); }
+      .frame { position: absolute; inset: 26px; border: 1px solid rgba(216,178,110,.28); }
+      .frame::before, .frame::after {
+        content: ''; position: absolute; width: 18px; height: 18px; border: 1px solid rgba(216,178,110,.6);
+      }
+      .frame::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
+      .frame::after { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }
+      .content {
+        position: absolute; inset: 70px 78px; display: flex; align-items: center; justify-content: space-between; gap: 40px;
+      }
+      .left { max-width: 720px; }
+      .stamp {
+        display: inline-block; border: 1px solid rgba(216,178,110,.45); border-radius: 2px;
+        color: #d8b26e; font-size: 12px; letter-spacing: .32em; padding: 6px 12px 6px 15px;
+        text-transform: uppercase; transform: rotate(-1.2deg); margin-bottom: 26px;
+      }
+      h1 {
+        font-family: Georgia, 'Times New Roman', serif; font-weight: 600;
+        font-size: 104px; line-height: .88; letter-spacing: .015em; color: #f1ece2;
+        text-shadow: 0 6px 60px rgba(0,0,0,.7);
+      }
+      h1 em { display: block; font-style: italic; color: #d8b26e; letter-spacing: .06em; padding-left: 6px; }
+      .tagline {
+        font-family: Georgia, serif; font-style: italic; color: #b9b3a8;
+        font-size: 22px; margin-top: 20px; max-width: 540px; line-height: 1.35;
+      }
+      .meta { margin-top: 22px; font-size: 11px; letter-spacing: .34em; color: #8b939b; text-transform: uppercase; }
+      .badges { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+      .badges span {
+        font-size: 9.5px; letter-spacing: .16em; color: #cfc9bd; border: 1px solid rgba(216,178,110,.22);
+        border-radius: 999px; padding: 5px 10px; text-transform: uppercase; background: rgba(255,255,255,.02);
+      }
+      .icon-wrap { position: relative; flex: 0 0 auto; }
+      .icon-wrap::before {
+        content: ''; position: absolute; inset: -40px; border-radius: 50%;
+        background: radial-gradient(circle, rgba(216,178,110,.16), transparent 65%);
+      }
+      .icon-wrap img { position: relative; width: 260px; height: 260px; border-radius: 34px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
+      .footer {
+        position: absolute; left: 78px; right: 78px; bottom: 44px; display: flex; justify-content: space-between;
+        font-size: 10px; letter-spacing: .28em; color: #6f777f; text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="rain"></div>
+    <div class="vignette"></div>
+    <div class="frame"></div>
+    <div class="content">
+      <div class="left">
+        <div class="stamp">Season One · A Harbor City Case File</div>
+        <h1>THE LAST<em>WITNESS</em></h1>
+        <p class="tagline">One woman is missing. Everyone tells a different story.</p>
+        <div class="meta">An interactive crime thriller</div>
+        <div class="badges"><span>Free to play</span><span>No account</span><span>Installs from the browser</span></div>
+      </div>
+      <div class="icon-wrap">
+        <img src="../public/icons/icon-512.png" alt="" />
+      </div>
+    </div>
+    <div class="footer"><span>Harbor City · Season One</span><span>Investigate · Interrogate · Decide</span></div>
+  </body>
+</html>
